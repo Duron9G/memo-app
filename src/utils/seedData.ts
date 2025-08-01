@@ -16,7 +16,7 @@ export const sampleMemos: Memo[] = [
     id: '2',
     title: 'React 18 새로운 기능 학습',
     content:
-      'React 18에서 새로 추가된 기능들을 학습해야 함:\n\n1. Concurrent Features\n2. Automatic Batching\n3. Suspense 개선사항\n4. useId Hook\n5. useDeferredValue Hook\n\n이번 주말에 공식 문서를 읽고 간단한 예제를 만들어보자.',
+      '# React 18 새로운 기능들\n\nReact 18에서 새로 추가된 **주요 기능들**을 학습해야 함:\n\n## 📋 학습 목록\n\n1. **Concurrent Features**\n   - Time Slicing\n   - Suspense for Data Fetching\n\n2. **Automatic Batching**\n   - 성능 개선\n   - 리렌더링 최적화\n\n3. **Suspense 개선사항**\n   - 서버사이드 렌더링 지원\n\n4. **새로운 Hooks**\n   - `useId` Hook\n   - `useDeferredValue` Hook\n   - `useTransition` Hook\n\n## 📅 학습 계획\n\n> 이번 주말에 공식 문서를 읽고 간단한 예제를 만들어보자.\n\n```javascript\n// useTransition 예제\nconst [isPending, startTransition] = useTransition();\n\nstartTransition(() => {\n  setSearchTerm(input);\n});\n```\n\n---\n\n**참고 자료:**\n- [React 18 공식 문서](https://react.dev)\n- [React 18 블로그 포스트](https://react.dev/blog)',
     category: 'study',
     tags: ['React', '학습', '개발'],
     createdAt: new Date(Date.now() - 5 * 24 * 60 * 60 * 1000).toISOString(), // 5일 전
@@ -56,11 +56,21 @@ export const sampleMemos: Memo[] = [
     id: '6',
     title: '성능 최적화 아이디어',
     content:
-      '웹 애플리케이션 성능 최적화 방법들:\n\n프론트엔드:\n- 이미지 최적화 (WebP, lazy loading)\n- 코드 스플리팅\n- 번들 크기 최적화\n- 캐싱 전략\n\n백엔드:\n- 데이터베이스 쿼리 최적화\n- CDN 활용\n- 서버 사이드 렌더링\n- API 응답 캐싱\n\n모니터링:\n- Core Web Vitals 측정\n- 성능 예산 설정',
+      '# 🚀 웹 애플리케이션 성능 최적화\n\n## 프론트엔드 최적화\n\n### 🖼️ 이미지 최적화\n- **WebP 포맷** 사용\n- **Lazy Loading** 구현\n- 적절한 이미지 크기 설정\n\n### 📦 번들 최적화\n- **코드 스플리팅**으로 초기 로딩 시간 단축\n- **Tree Shaking**으로 불필요한 코드 제거\n- **Dynamic Import** 활용\n\n```javascript\n// 코드 스플리팅 예제\nconst LazyComponent = lazy(() => import("./LazyComponent"));\n```\n\n### 💾 캐싱 전략\n- **Service Worker** 활용\n- **HTTP 캐싱** 헤더 설정\n- **브라우저 캐시** 최적화\n\n## 백엔드 최적화\n\n### 🗄️ 데이터베이스\n- **인덱스** 최적화\n- **쿼리** 성능 튜닝\n- **Connection Pooling**\n\n### 🌐 CDN 및 캐싱\n- **CDN** 활용으로 전세계 배포\n- **Redis** 캐싱\n- **API 응답** 캐싱\n\n## 📊 모니터링\n\n| 지표 | 목표 | 도구 |\n|------|------|------|\n| **LCP** | < 2.5s | Lighthouse |\n| **FID** | < 100ms | Web Vitals |\n| **CLS** | < 0.1 | PageSpeed |\n\n> **중요:** 성능 예산을 설정하고 지속적으로 모니터링하자!\n\n---\n\n**참고 자료:**\n- [Web.dev Performance](https://web.dev/performance/)\n- [Google PageSpeed Insights](https://pagespeed.web.dev/)',
     category: 'idea',
     tags: ['성능', '최적화', '웹개발'],
     createdAt: new Date(Date.now() - 20 * 24 * 60 * 60 * 1000).toISOString(), // 20일 전
     updatedAt: new Date(Date.now() - 12 * 24 * 60 * 60 * 1000).toISOString(), // 12일 전
+  },
+  {
+    id: '7',
+    title: '마크다운 문법 가이드',
+    content:
+      '# 📝 마크다운 문법 가이드\n\n마크다운을 사용하여 **멋진 메모**를 작성해보세요!\n\n## 기본 문법\n\n### 제목 (Headers)\n```markdown\n# H1 제목\n## H2 제목\n### H3 제목\n```\n\n### 텍스트 스타일링\n- **굵은 글씨** (`**텍스트**`)\n- *기울임체* (`*텍스트*`)\n- ~~취소선~~ (`~~텍스트~~`)\n- `인라인 코드` (`` `코드` ``)\n\n### 목록\n#### 순서 없는 목록\n- 첫 번째 항목\n- 두 번째 항목\n  - 하위 항목\n  - 또 다른 하위 항목\n\n#### 순서 있는 목록\n1. 첫 번째 단계\n2. 두 번째 단계\n3. 세 번째 단계\n\n### 링크와 이미지\n- 링크: [Google](https://google.com)\n- 이미지: ![Alt text](image-url)\n\n### 인용문\n> 이것은 인용문입니다.\n> 여러 줄로 작성할 수 있습니다.\n\n### 코드 블록\n```javascript\nfunction hello() {\n  console.log("Hello, Markdown!");\n}\n```\n\n### 표 (Table)\n| 기능 | 설명 | 지원 여부 |\n|------|------|----------|\n| 제목 | H1-H6 지원 | ✅ |\n| 목록 | 순서/무순서 | ✅ |\n| 코드 | 인라인/블록 | ✅ |\n\n### 구분선\n---\n\n## 💡 팁\n\n> **Pro Tip:** 실시간 프리뷰를 보면서 작성하면 더 쉽게 마크다운을 익힐 수 있어요!\n\n**즐거운 마크다운 작성하세요!** 🎉',
+    category: 'study',
+    tags: ['마크다운', '문법', '가이드'],
+    createdAt: new Date(Date.now() - 1 * 60 * 60 * 1000).toISOString(), // 1시간 전
+    updatedAt: new Date(Date.now() - 1 * 60 * 60 * 1000).toISOString(),
   },
 ]
 
